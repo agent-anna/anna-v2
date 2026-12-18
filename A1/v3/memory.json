@@ -231,8 +231,16 @@
       "status": "FALLBACK_VERIFIED",
       "log_file": "A1/v3/logs/aa01-v3-exec-2026-12-17T17-52-53-002Z.md",
       "notes": "API Network Exception: This operation was aborted"
+    },
+    {
+      "date": "2026-12-18T04:57:50.993Z",
+      "workspace": "A1/v3",
+      "action": "scheduled_or_default_audit",
+      "status": "FALLBACK_VERIFIED",
+      "log_file": "A1/v3/logs/aa01-v3-exec-2026-12-18T04-57-50-449Z.md",
+      "notes": "Dahl API Error [HTTP 503]: {\"error\":{\"message\":\"all hosts are at capacity\"}}\n"
     }
   ],
   "workspace": "A1/v3",
-  "last_updated": "2026-12-17T17:52:53.007Z"
+  "last_updated": "2026-12-18T04:57:50.993Z"
 }
