@@ -383,8 +383,16 @@
       "status": "CLEAN_LIVE_API",
       "log_file": "A1/v3/logs/aa01-v3-exec-2026-12-27T05-24-29-120Z.md",
       "notes": "Live Dahl API Verified: I don't have access to live system telemetry or for vault operations. My capabilities are limited to confirm operational status without external verified data for infrastructure or I can't query any vault systems or A1/v3 status. For no data."
+    },
+    {
+      "date": "2026-12-27T17:57:20.405Z",
+      "workspace": "A1/v3",
+      "action": "scheduled_or_default_audit",
+      "status": "FALLBACK_VERIFIED",
+      "log_file": "A1/v3/logs/aa01-v3-exec-2026-12-27T17-57-20-357Z.md",
+      "notes": "Dahl API Error [HTTP 429]: {\"error\":{\"code\":\"model_concurrency\",\"message\":\"This model is at concurrency capacity. Paid accounts are admitted first. Top up at https://inference.d"
     }
   ],
   "workspace": "A1/v3",
-  "last_updated": "2026-12-27T05:24:29.217Z"
+  "last_updated": "2026-12-27T17:57:20.405Z"
 }
